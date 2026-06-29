@@ -37,7 +37,7 @@ This project demonstrates deploying a complete web application stack on AWS usin
 ## Project Structure
 
 ```
-day22/
+Two-Tier-AWS-Application/
 ├── main.tf                          # Root module - orchestrates all modules
 ├── variables.tf                     # Root variables
 ├── outputs.tf                       # Root outputs

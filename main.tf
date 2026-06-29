@@ -1,4 +1,4 @@
-# Day 22 - RDS Database Mini Project
+# Two Tier application on AWS with Terraform
 # Main Configuration - Root Module
 
 terraform {
